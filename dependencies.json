@@ -3,39 +3,39 @@
   "routes": {
     "core": {
       "repository": "prompt-management",
-      "revision": "cc8b0355c3d73daccaf9e7c8bc740a817de44a6e",
+      "revision": "0a2a66d8263a617c545a0c0259e322387540c1f6",
       "files": {
         "management-methodology.md": "471e97424e7c597eb76896c2ef80ea6b29249d295a89c7d611bc96dcbbbf4370"
       }
     },
     "relationships": {
       "repository": "prompt-relationships",
-      "revision": "4f4429a5f603498e7bd278f9b1c8dc8e4125e30d",
+      "revision": "45b88142b5b33400b2943c192628e9f5da8e9ddd",
       "files": {
-        "relationships.md": "65fb920ca7c6ea8c81a4a167e3110086c07fc26ddee6d2e21060fa53bb81f9b7",
+        "relationships.md": "89d2a22b09310c628cba149f9604f7344bf01064dbff06949c013dbfd72c6e67",
         "relationships-methodology.md": "e2be1c42a86a8d13b69262ee56e76bbecd986d157dd319408199e1c373aaf720",
-        "workflow.md": "505e4e42d94b732a4b71f203e2c997d62f32ffcca211bc7c0b8b8b664c98e018",
+        "workflow.md": "50a1e97af34d887d25fa05c6bd15f34d77c0cd631874f73f17330e44941860ca",
         "references/boundaries.md": "afcb45d51b778e372e2bac56230ef7b8654140f875249dab36c8bf2dfc355fa7",
         "roles/reader.md": "ae100245f0943866d9c99ac1b6595c51c17cf23c3e24759882da3a543f4b3b83",
-        "roles/reviewer.md": "6eb868dcfb32d4e122131d343b9721044b1607c8f6a47dd8d10afbe4ddefe059",
+        "roles/reviewer.md": "c6e3cfde6b78704fd6abcd3749955b5bee3cd24f1403c241cc11f4ff76ed21e9",
         "templates/state.md": "416c7b171c77a00bf89fc6e17fa1d9663187653fcffc5546b45dd1fad5f79fa5"
       }
     },
     "job-search": {
       "repository": "prompt-job-search",
-      "revision": "100fde5b7c8234572e088fde0bb250f5729aaaee",
+      "revision": "15f3355e7bc4dbd954bcbaf3d508c880d87aed56",
       "files": {
-        "job-search.md": "41baa335202f8ea9db0838ecb56b2ea730ebf51df1861f5b3d1b92a7abb76219",
+        "job-search.md": "2df182898474289448333b2efeb8e23b8a36c70181b8519f2d9d9e3b910e4855",
         "job-search-methodology.md": "9a0ab6c8ff37ac0b09c51640071dcbb1f02e8aaa0cbf8a3d3253ff72fb4ca677",
-        "workflow.md": "8dbe60543c35877f1af0605b441cd67bb9d3d6bbad586967b5395e49758d70d3",
+        "workflow.md": "c0e09e699270a1080c0a9e1ad42dfbdf85c3dd920f243fe4020d1e1f5396a843",
         "campaign.md": "35cd3c463f3e14e79d5f559b5b41e919f334618adfb6b5c464b4d1b8245526e6",
         "resume.md": "ce61f6912e1f111ff2018feeaecf32b0e72c8bd1bf2c4532c2289849b3474d01",
         "contracts/work-evidence-v1.md": "5a6b3d15565b6819823465ceb628075fac3a9b6c5ff4c865d1793fd6b23d4f90",
-        "templates/task.md": "e3ae4ccaa108069aa0c2a6083d0f615e8783fd2efad6dce4d050078001b70e87",
+        "templates/task.md": "1191a2918471c92213f0ac495a3caa521fc3fd03b57b1b17ad84f23d21ebc3fd",
         "templates/campaign.md": "699b2c8ce2079231f1714b591243d2566fbe1592554eb7f52f3136ffc5b0fd86",
         "templates/resume-facts.md": "f67f24ea287b0bcb955cbb89c4c41aa0ed0f539e31e128e03141c7c4540768b2",
-        "roles/reviewer.md": "c92ea4202b22d3d1c1acaa42f64710228ca78b9bced85fe19a2db43c92291c93",
-        "roles/target-reader.md": "1d0ad3191c8a26f45c0bb2f18a0274eb874b34ece06c1ce611c64768def287e3",
+        "roles/reviewer.md": "e85325177de5d50c489b22a438d03125d69f85d6af1479bfb48d724bc8478049",
+        "roles/target-reader.md": "6d56b10dd6b89d6ef793f0bb3d1c0dc42adb9a9a5b62a2ebf3b2ef3660532567",
         "scripts/job_ledger.py": "7feda473c5f7f700713386720664ce5e056780f18b984849bec39f272fedd57e",
         "scripts/README.md": "cf7c9f198b0f06883405f9e1eac05d3d9068c2e39bf334923370d591e7bddba8",
         "docs/ats-research.md": "9e391c4ce8a9fdcc06dbcd0c96e46a8f910ffdd1b8c0106aba6e3cf3caa1b5ce",
@@ -53,16 +53,16 @@
     },
     "hiring": {
       "repository": "promt-hiring-staff",
-      "revision": "4c981ee7b42f3c454772cfca2085794fb498b11c",
+      "revision": "4ebe4407a68a08da6a0870e0dec68a21837d7356",
       "files": {
-        "prompt-hiring.md": "f5ea211efe30c6be47e0502c929acfa4847a6e903a4d4a476453832e991fdcef",
-        "workflow.md": "558887a8c9dc8e97cd1dc43c7077abb620939b7b53b20b94535ec5c2db9870c9",
+        "prompt-hiring.md": "e7efa293c6f605c6a2e32883440c1ad4f850d1437a70bb03ce7b887b16576ff6",
+        "workflow.md": "1f46d8212270644b0bd43f4130b6090bdf2315b4fa367a81215831707a65f7fa",
         "references/methodology.md": "684db7a579a512a147e1a5720eee8c5a4fcf11c0df0cf0b8ca4b541166de6fa4",
         "references/hh.md": "cdad89d8f7950b9abb6dac1cd80c92c83089dbb78c80c73c72f2c2bc17f8fb58",
         "contracts/work-evidence-v1.md": "5a6b3d15565b6819823465ceb628075fac3a9b6c5ff4c865d1793fd6b23d4f90",
-        "templates/task.md": "e71aa5dcc4d8af6de381b95fbf7c21ad9820b6e0024f9fbb8db72e697b125ae9",
-        "roles/writer.md": "f27a6b4b3b9b7efa38f5ae238fe52da2b310e50ed7a7c4799625d2eff77273bb",
-        "roles/reviewer.md": "6b673f663f075dd70006cfa7ea1e7733ec4f7effb705288846d4f8a475ddc74a",
+        "templates/task.md": "f87c8193595d4f3e9d5cdc5517a2797db0f22f3776a194ee285cc1ec4eabe8ca",
+        "roles/writer.md": "4b3e716a4b52f971d369489a4b0d032c213a5732756bbcbadea58e4235e22d92",
+        "roles/reviewer.md": "7833068f7b98a1d5243df90bd0adf3772891fe320df4434cdc9e91be515f5354",
         "roles/target-reader.md": "15151d15542f424552d833dbc753b2a70ff2b1555545cb20bfd5da9731c28f9e",
         "scripts/workload.py": "7ef2722ae466cb55583de4752b8f036ee61ce5c8a070f9951241b4e23257b42a",
         "scripts/check_pair.py": "427c0fceaa2d3ec9a3d406ba0a97eb5f55a90b3e1664df642369f47bef652d66",
@@ -72,13 +72,13 @@
     },
     "audience": {
       "repository": "prompt-audience-research",
-      "revision": "375c633fe7bfab7dda333824ea03a44f30debcb4",
+      "revision": "f331446e07802309250d2758cd42627d6b5bc92b",
       "files": {
-        "audience-research.md": "2ad9d30b2beef3ae85f06ae3b7e890c18d3b291abe6c1c5338dd03d62b361578",
-        "workflow.md": "f42d1eb54b7a2bb7e0a6aa9cdea25a9a4e6d54d9b0e6425befff2fc9f77d089b",
+        "audience-research.md": "b140c4e6ec9631c23abb1b599114a1f2c21a2781db86c0bd6f15437962a6eae2",
+        "workflow.md": "7cd2fd9e3275b11e99f7474c2e4a96f3dbd283f96254a4ea484d23f0d7ceb10c",
         "evidence-contract.md": "226a9e2b4d0fe3ca3d3c8a9cfa20f941a0344d0254a925cc5cdbab60d976a23c",
-        "templates/state.md": "a3582ffed38dd24036fac8cb37934b4491ab35af2000ed85d9ff79e0f1a714cf",
-        "roles/research-reviewer.md": "2619ebe4df5cb17e3fda3356539e46b6c9f71c79b5a57eb24f016ccd26d01718",
+        "templates/state.md": "0ef45a4abe1566aca2a047e83f6ff0409289a906d54abae21cf4c3d20a70bac1",
+        "roles/research-reviewer.md": "34fe50772d32e65e36470acc219c2a94a24d7b272b192c9749a612a5df210cf4",
         "references/00-context.md": "3ddf0b4780189f05a9e6342b210e37fcadfa97d4ca411af23979ff96fde73248",
         "references/01-segment.md": "c0ae2540cf23be61375488d0c33ed8cb29483dc129887d750dc65818a7d24c5b",
         "references/02-portrait.md": "db4cc9c4bfd8a5e2333ef8855f83828d13fa824247b03eb95ce945afc36058b2",

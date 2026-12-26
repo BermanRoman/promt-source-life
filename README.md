@@ -54,6 +54,7 @@ flowchart TD
 - [master-prompt.md](master-prompt.md) — точка входа и карта чтения.
 - [core/orchestration.md](core/orchestration.md) — роли, передача, проверка и продолжение.
 - [core/storage.md](core/storage.md) — две реплики, приватность, очередь и удаление.
+- [core/breaker.md](core/breaker.md) — мастер-ломастер: проверка на копии перед сдачей изменений.
 - [integrations/components.md](integrations/components.md) — шесть маршрутов внешних компонентов.
 - [diary.md](diary.md) — шаблоны справки и дневных записей.
 - [docs/setup.md](docs/setup.md) — подготовка среды и безопасное обновление.
